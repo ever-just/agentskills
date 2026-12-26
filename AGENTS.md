@@ -165,6 +165,7 @@
 |-------|------|----------|
 | **Production Agent Audit** | `skills/production-agent-audit/SKILL.md` | Auditing how deployed AI agents perform across channels from real logs — objective good/bad report |
 | **EC2 Instance Connect Data Pull** | `skills/ec2-instance-connect-data-pull/SKILL.md` | Read-only prod shell with no stored SSH key; extract Mongo/container logs via tar+base64 over SSH |
+| **SSM Chunked Data Pull** | `skills/ssm-chunked-data-pull/SKILL.md` | Read-only prod pull through AWS SSM Run Command with no SSH: base64-wrapped scripts, tar on the box, 23,000-char chunk reads verified by per-chunk checksums |
 | **Agent Quality Grading** | `skills/agent-quality-grading/SKILL.md` | Grading agent conversations (task/speed/tools/message), generated assets, and prompts/configs |
 | **Finding → Fix Remediation** | `skills/finding-forensic-remediation/SKILL.md` | Turning audit findings into a git-grounded, prioritized fix backlog (root cause, when-introduced, status, exact fix) |
 | **Temporal Finding Validation** | `skills/temporal-finding-validation/SKILL.md` | Cross-checking findings vs the commit timeline (UTC-normalized) to confirm still-live vs already-fixed |
@@ -263,6 +264,7 @@
 | **Grilling** | `skills/grilling/SKILL.md` | Stress-testing a plan, decision, or idea — a relentless, one-question-at-a-time Socratic interview with recommended answers, deferring only real decisions to the human |
 | **Handoff** | `skills/handoff/SKILL.md` | Ending a session, running low on context, or continuing work in a new session — compact the conversation into a standalone handoff doc (state, decisions + why, suggested skills), redacted, referencing rather than duplicating other artifacts |
 | **Wayfinder** | `skills/wayfinder/SKILL.md` | Planning work too big for one agent session as a shared map of decision tickets on an issue tracker (or local files), resolved one at a time across as many sessions as it takes |
+| **Small Mac Agent Resource Guard** | `skills/small-mac-agent-resource-guard/SKILL.md` | A small Mac crashes or runs out of disk during multi-agent work: diagnose Jetsam kills, cap the Docker VM, size fan-out to free memory, reclaim disk safely between batches |
 
 ## Decision Tree
 
