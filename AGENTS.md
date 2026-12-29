@@ -74,6 +74,7 @@
 | **Product Hunt Launch** | `skills/product-hunt-launch/SKILL.md` | Preparing and shipping a Product Hunt launch — copy, on-brand gallery assets at PH's exact sizes, demo video to YouTube, manual-submission handoff (the API has no launch-creation mutation) |
 | **Deploy-Log Forensics** | `skills/deploy-log-forensics/SKILL.md` | Attributing what changed on production (commit → module → tenant → time) from CI/CD run logs when there's NO server access — run→commit-range mapping, log change-markers, caused-vs-exposed, diagnostic-dispatch hygiene |
 | **Production Revert Discipline** | `skills/production-revert-discipline/SKILL.md` | Safely reverting a deployed feature on a stateful platform — culprit binding, dependency check on later commits, what a revert does NOT undo (DB installs, exposed core surfaces), the stale-revert decay rule |
+| **Dark Start Disaster Recovery** | `skills/dark-start-disaster-recovery/SKILL.md` | Restoring a multi-container product from backup onto a different server without it emailing, charging or publishing by surprise: side effects held, row counts proven, hostnames tested privately, canary cutover, holds released one at a time |
 
 ### EVERJUST PLATFORM (everjust.app Odoo 19 multi-tenant SaaS)
 
