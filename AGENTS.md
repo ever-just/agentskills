@@ -75,6 +75,8 @@
 | **Deploy-Log Forensics** | `skills/deploy-log-forensics/SKILL.md` | Attributing what changed on production (commit → module → tenant → time) from CI/CD run logs when there's NO server access — run→commit-range mapping, log change-markers, caused-vs-exposed, diagnostic-dispatch hygiene |
 | **Production Revert Discipline** | `skills/production-revert-discipline/SKILL.md` | Safely reverting a deployed feature on a stateful platform — culprit binding, dependency check on later commits, what a revert does NOT undo (DB installs, exposed core surfaces), the stale-revert decay rule |
 | **Dark Start Disaster Recovery** | `skills/dark-start-disaster-recovery/SKILL.md` | Restoring a multi-container product from backup onto a different server without it emailing, charging or publishing by surprise: side effects held, row counts proven, hostnames tested privately, canary cutover, holds released one at a time |
+| **Reversible Third-Party Writes** | `skills/reversible-third-party-writes/SKILL.md` | Replacing or deleting records in a system the customer owns (DNS as the worked example) so any failure puts back exactly what was there: clash table, save before delete, first write only, restore every name, live proof |
+| **MCP Server as OAuth Client** | `skills/mcp-server-as-oauth-client/SKILL.md` | Connecting to a vendor with no self-serve OAuth programme by becoming a client of its hosted MCP server: discovery, dynamic registration, PKCE, tool allow list, truncated answers, revocation, negative control |
 
 ### EVERJUST PLATFORM (everjust.app Odoo 19 multi-tenant SaaS)
 

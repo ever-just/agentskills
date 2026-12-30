@@ -6,3 +6,5 @@
 {"ts": "2026-12-26T16:16:56.536Z", "skill": "workflow-authoring", "via": "skill-tool", "sid_hash": "1b9a4027c5", "in_repo": false}
 {"ts": "2026-12-26T16:19:37.766Z", "skill": "workflow-authoring", "via": "skill-tool", "sid_hash": "3872252bc3", "in_repo": false}
 {"ts": "2026-12-29T00:25:14.833Z", "skill": "claude-in-chrome", "via": "skill-tool", "sid_hash": "606cd19507", "in_repo": false}
+{"ts": "2026-12-29T04:33:44.668Z", "skill": "dark-start-disaster-recovery", "via": "skill-tool", "sid_hash": "606cd19507", "in_repo": true}
+{"ts": "2026-12-30T03:39:27.076Z", "skill": "claude-session-archaeology", "via": "skill-tool", "sid_hash": "30d01e27e2", "in_repo": true}
