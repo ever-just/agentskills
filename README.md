@@ -2,24 +2,24 @@
 
 Agent skills for Claude Code and other file-reading coding agents
 
-**Status:** Maintained · 182 `SKILL.md` files · MIT · public
+**Status:** Maintained · 184 `SKILL.md` files · MIT · public
 
 [![license](https://img.shields.io/badge/license-MIT-1D1D1F?style=flat)](./LICENSE)
-[![skills](https://img.shields.io/badge/skills-182-1D1D1F?style=flat)](./AGENTS.md)
+[![skills](https://img.shields.io/badge/skills-184-1D1D1F?style=flat)](./AGENTS.md)
 
 [Skill index](./AGENTS.md) · [Contributing](./CONTRIBUTING.md) · [Skill authoring](./skills/white-paper-writing/blastum-skill-authoring/SKILL.md) · [Agent Skills spec](https://agentskills.io) · [Claude Code skills docs](https://code.claude.com/docs/en/skills)
 
 |  |  |
 |---|---|
-| **What it is** | A library of 182 `SKILL.md` procedures that teach a coding agent a job |
+| **What it is** | A library of 184 `SKILL.md` procedures that teach a coding agent a job |
 | **Who it's for** | Anyone driving Claude Code, Cursor, Windsurf, Codex or Gemini CLI |
 | **Live at** | [github.com/ever-just/agentskills](https://github.com/ever-just/agentskills) — the repo *is* the product; there is no hosted service and no account |
 | **Stack** | Markdown + YAML frontmatter · no build step · zero runtime dependencies |
-| **Status** | Maintained · 182 skills across 142 directories · 103 commits · 35 merged PRs · last skill landed 2026-12-29 |
+| **Status** | Maintained · 184 skills across 144 directories · 104 commits · 35 merged PRs · last skill landed 2026-12-30 |
 
 A skill is a single Markdown file that tells an agent how to do one job properly: the method,
 the decision tree, the commands, and the mistakes that were actually made the first time.
-This repo holds 182 of them, written while shipping real systems and corrected afterwards.
+This repo holds 184 of them, written while shipping real systems and corrected afterwards.
 Clone it, drop the directories you want into your agent's skills folder, and the agent stops
 improvising.
 
@@ -124,6 +124,12 @@ Every bullet below points at a file in this repo. The numbers are recorded runs,
 - **Offer sign-in for a vendor that has no OAuth programme**: use its hosted MCP server as the
   OAuth route, and catch shortened answers before they look like missing data →
   `skills/mcp-server-as-oauth-client/SKILL.md`
+- **Get a Domain Connect template accepted**: lint it, produce the two test links reviewers ask
+  for, and open a one-file pull request without cloning →
+  `skills/domain-connect-template-pr/SKILL.md`
+- **Catch a bare domain and www redirecting to each other**: read the hop chain, and say "cannot
+  tell" instead of raising a false alarm →
+  `skills/apex-www-redirect-loop-detection/SKILL.md`
 - **Attribute a production change with no server access** — map CI/CD run logs to commit
   ranges to targets, and separate *caused* from *merely exposed* →
   `skills/deploy-log-forensics/SKILL.md`
@@ -184,7 +190,7 @@ into another agent's skills folder still works.
 │   └── visual-creation-rules.md    # cross-skill rules shared by the video/animation family
 ├── templates/
 │   └── project-scaffolds.md        # scaffold commands several skills call out to
-└── skills/                         # 142 top-level directories, 182 SKILL.md files
+└── skills/                         # 144 top-level directories, 184 SKILL.md files
     ├── production-agent-audit/     # single-file skill — SKILL.md and nothing else
     ├── deep-research/              # multi-file skill — methodology, quick reference, examples
     ├── system-design-architecture/ # the 3-entry-point shape: SKILL.md → references/INDEX.md → README.md
@@ -250,7 +256,7 @@ the YAML frontmatter at the top of each `SKILL.md` — this is what an agent har
 |---|---|---|---|
 | `name` | yes | — | Lowercase, hyphens, ≤64 chars, identical to the directory name |
 | `description` | yes | — | ≤1024 chars. What it does **and** when to use it, in the words a user would say. This single line decides whether the skill is ever loaded |
-| `version` | no | — | Present on 12 of 182 skills; imported skills that carry one keep it |
+| `version` | no | — | Present on 12 of 184 skills; imported skills that carry one keep it |
 | `license` | no | repo MIT | Present on 8 skills imported from other authors under their own terms |
 | `tags`, `author`, `metadata` | no | — | Carried through from imported skills; not used for matching |
 
@@ -322,7 +328,7 @@ removing a skill removes the behaviour, since nothing else in the agent depends 
 
 ## Known limitations
 
-- **45 of 182 `SKILL.md` files have no YAML frontmatter.** Harnesses that auto-discover skills
+- **45 of 184 `SKILL.md` files have no YAML frontmatter.** Harnesses that auto-discover skills
   by frontmatter will not see them. They still work when read by path, or through `AGENTS.md`.
 - **Five skills exceed the repo's own 500-line lint ceiling.** They are the oldest large ones
   and have not been split into the progressive-disclosure shape yet.

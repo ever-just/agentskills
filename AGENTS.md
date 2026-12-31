@@ -77,6 +77,8 @@
 | **Dark Start Disaster Recovery** | `skills/dark-start-disaster-recovery/SKILL.md` | Restoring a multi-container product from backup onto a different server without it emailing, charging or publishing by surprise: side effects held, row counts proven, hostnames tested privately, canary cutover, holds released one at a time |
 | **Reversible Third-Party Writes** | `skills/reversible-third-party-writes/SKILL.md` | Replacing or deleting records in a system the customer owns (DNS as the worked example) so any failure puts back exactly what was there: clash table, save before delete, first write only, restore every name, live proof |
 | **MCP Server as OAuth Client** | `skills/mcp-server-as-oauth-client/SKILL.md` | Connecting to a vendor with no self-serve OAuth programme by becoming a client of its hosted MCP server: discovery, dynamic registration, PKCE, tool allow list, truncated answers, revocation, negative control |
+| **Domain Connect Template PR** | `skills/domain-connect-template-pr/SKILL.md` | Adding or updating a template in the public Domain Connect repo: compare with live, lint, two editor test links, signing key check, one-file pull request through the GitHub API without cloning |
+| **Apex/www Redirect Loop Detection** | `skills/apex-www-redirect-loop-detection/SKILL.md` | Finding a bare domain and www that redirect to each other forever: hop chain rules, three answers (loops, does not loop, cannot tell), false alarm cases, one alert per change |
 
 ### EVERJUST PLATFORM (everjust.app Odoo 19 multi-tenant SaaS)
 
